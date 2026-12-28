@@ -1,0 +1,162 @@
+[
+  {
+    "group": "Start here",
+    "topics": [
+      {
+        "slug": "welcome",
+        "description": "Find your place in the UbunCast community and choose your own path.",
+        "keywords": "home welcome about overview independence open source self hosting local lan vpn vps dedicated server"
+      },
+      {
+        "slug": "first-show",
+        "description": "Install on Linux, try the safe demo, and make a private first recording.",
+        "keywords": "install download ubuntu debian demo microphone beginner"
+      },
+      {
+        "slug": "show-plans",
+        "description": "Example setups for radio, a podcast, education, events, mobile and everyday conversations.",
+        "keywords": "workflow audience checklist journalism musician community"
+      },
+      {
+        "slug": "studio",
+        "description": "Understand scenes, sources, the preview, mixer and output controls.",
+        "keywords": "workspace settings keyboard sources add source scene camera"
+      }
+    ]
+  },
+  {
+    "group": "Create your sound",
+    "topics": [
+      {
+        "slug": "voice",
+        "description": "Why Radio Ready Production starts with its default filters, gate, isolation, voice EQ, two compressors and limiter; customize your sound.",
+        "keywords": "radio ready production noise suppress noise gate body presence limiter default starting preset compressor threshold ratio attack release knee makeup input gain highpass lowpass oversampling"
+      },
+      {
+        "slug": "mixing",
+        "description": "Decide what Main, Radio, Monitor and six recording tracks hear.",
+        "keywords": "fader routing volume meters dbfs tracks mixing"
+      },
+      {
+        "slug": "pads",
+        "description": "Trigger a jingle, sound effect, background bed or video clip without losing your flow.",
+        "keywords": "audio pad video pad cue loop starter sounds seek"
+      },
+      {
+        "slug": "playlists",
+        "description": "Organize music, use Real Shuffle and rotate station IDs or announcements.",
+        "keywords": "music real shuffle rotation playlist commercials import files folders"
+      },
+      {
+        "slug": "visuals",
+        "description": "Add a picture, camera and automatic now-playing titles; publish Icecast metadata.",
+        "keywords": "overlay screen share picture song title metadata visual camera capture fps 720p canvas video settings quality"
+      },
+      {
+        "slug": "quality-settings",
+        "description": "Understand and adapt the default audio, video, encoder, recording, Relay and phone quality settings.",
+        "keywords": "defaults audio video settings sound bitrate codec 48 khz stereo 720p 1080p fps canvas keyframe gop crf veryfast lufs master gain limiter monitor buffer hls mobile quality starting approach"
+      }
+    ]
+  },
+  {
+    "group": "Share and record",
+    "topics": [
+      {
+        "slug": "audio-cable",
+        "description": "Bring the processed Main mix into compatible apps and everyday conversations.",
+        "keywords": "virtual microphone audio cable call voice conversation pipewire pulseaudio"
+      },
+      {
+        "slug": "destinations",
+        "description": "Choose and configure RTMP and Icecast destinations on your terms.",
+        "keywords": "stream broadcasting destination server stream key icecast rtmp network"
+      },
+      {
+        "slug": "captions",
+        "description": "Set up captions and transcripts, choose a Whisper model, and size your home computer or VPS.",
+        "keywords": "whisper caption subtitles speech recognition cc srt webvtt accessibility model cpu ram vcpu vps gpu base.en tiny small medium turbo large-v3 int8 hardware"
+      },
+      {
+        "slug": "recording",
+        "description": "Save complete shows, clips, six-track recordings and a mastered publishing copy.",
+        "keywords": "archive recording replay f9 wav flac mp4 mkv mka mp3 lufs true peak mastering"
+      },
+      {
+        "slug": "remote",
+        "description": "Operate your running desktop studio from a phone on your trusted network.",
+        "keywords": "mobile console lan phone remote control port 8787"
+      }
+    ]
+  },
+  {
+    "group": "Own your broadcast",
+    "topics": [
+      {
+        "slug": "relay",
+        "description": "Install Relay and choose a home, LAN, VPN, VPS or dedicated server deployment.",
+        "keywords": "server self-host host rtmp hls ffmpeg vps relay lan vpn dedicated server local private"
+      },
+      {
+        "slug": "own-website",
+        "description": "Host the player and media at home, on LAN/VPN, on a VPS or dedicated server, with optional S3 delivery.",
+        "keywords": "viewer website github pages cdn s3 object storage cors bucket domain lan vpn home local private dedicated server hosting static public remote"
+      },
+      {
+        "slug": "reverse-proxy",
+        "description": "Configure complete HTTPS reverse proxies and WebSocket routes using Nginx, Apache or Caddy; learn about lighttpd and alternatives.",
+        "keywords": "proxy nginx apache caddy lighttpd haproxy traefik websocket wss 8788 secure 101 config reverse proxy desktop recording"
+      },
+      {
+        "slug": "tls-certificates",
+        "description": "Issue trusted HTTPS certificates with Let’s Encrypt, Certbot or Caddy and automate renewal.",
+        "keywords": "ssl tls https certificate certbot lets encrypt acme http-01 dns-01 cron cronjob systemd timer renew renewal hook caddy"
+      },
+      {
+        "slug": "mobile",
+        "description": "Go live from iPhone or Android with orientation, preview and mobile priority.",
+        "keywords": "phone mobile live browser broadcaster portrait landscape websocket https ssl tls reverse proxy nginx apache caddy lighttpd"
+      },
+      {
+        "slug": "mobile-recording",
+        "description": "Capture the original mobile feed while independently recording Studio.",
+        "keywords": "dual recording phone capture pairing key subtitles original mobile"
+      },
+      {
+        "slug": "relay-recording",
+        "description": "Record a private MP4 archive on Relay, combine parts, and manage disk space.",
+        "keywords": "relay archive recording mp4 parts combine recovery retention"
+      }
+    ]
+  },
+  {
+    "group": "Learn and get help",
+    "topics": [
+      {
+        "slug": "accessibility",
+        "description": "Personalize the interface and make a more inclusive production.",
+        "keywords": "screen reader blind low vision deaf hard of hearing keyboard orca accessibility contrast"
+      },
+      {
+        "slug": "ownership",
+        "description": "Retain your work, manage private data, protect passwords, and understand storage.",
+        "keywords": "privacy security rights database json sqlite mysql backup open source"
+      },
+      {
+        "slug": "performance",
+        "description": "Plan hardware, upload bandwidth, viewer capacity, and storage.",
+        "keywords": "benchmarks cpu ram gpu vps bandwidth 720p 1080p capacity latency whisper captions model self hosting lan vpn dedicated server upload"
+      },
+      {
+        "slug": "troubleshooting",
+        "description": "Practical first checks for sound, streams, captions, mobile and recording failures.",
+        "keywords": "error buffer offline no sound broken pipe fail troubleshooting support websocket proxy certificate tls lan vpn"
+      },
+      {
+        "slug": "glossary",
+        "description": "Find everyday definitions of technical terms, with direct tutorial links.",
+        "keywords": "glossary technical terms definitions acronym"
+      }
+    ]
+  }
+]
