@@ -106,7 +106,7 @@ def make(preview=False, screenshots=None, icon=None):
     sidebar.append('<div class="read-all"><a href="#all" data-nav-topic="all">Read all topics</a></div>')
     html_topics = "\n".join(render(t,preview,screenshots) for t in TOPICS)
     description = "Plain-English UbunCast tutorials, production tips, accessibility, and independent broadcasting."
-    meta = '' if preview else f'<meta property="og:type" content="website"><meta property="og:title" content="UbunCast Wiki — Cast your creativity"><meta property="og:description" content="{description}"><meta property="og:url" content="https://tyclifford.com/UbunCastWiki/"><meta property="og:image" content="https://tyclifford.com/UbunCastWiki/screenshots/studio.png"><meta property="og:image:alt" content="UbunCast Studio with its source mixer and program preview"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://tyclifford.com/UbunCastWiki/">'
+    meta = '' if preview else f'<meta property="og:type" content="website"><meta property="og:title" content="UbunCast Wiki — Cast your creativity"><meta property="og:description" content="{description}"><meta property="og:url" content="https://ubuncast.org/wiki/"><meta property="og:image" content="https://ubuncast.org/wiki/screenshots/studio.png"><meta property="og:image:alt" content="UbunCast Studio with its source mixer and program preview"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://ubuncast.org/wiki/">'
     review = '<p>Unpublished review demo · Desktop 0.0.2-alpha / Relay 0.5.1</p>' if preview else '<p>Desktop 0.0.2-alpha · Relay 0.5.1 · Documentation for the current alpha milestone.</p>'
     return f'''<!doctype html>
 <html lang="en" data-theme="dark" data-accent="pink">
@@ -121,7 +121,7 @@ def make(preview=False, screenshots=None, icon=None):
 <a class="skip" href="#main">Skip to tutorial content</a>
 <header class="masthead"><div class="shell header-row">
   <a class="brand" href="#welcome"><img src="{icon_src}" width="42" height="42" alt=""><div><h1>UbunCast Wiki</h1><small>Learn. Create. Broadcast.</small></div></a>
-  <nav class="header-links" aria-label="Product links"><a href="https://tyclifford.com/UbunCast/">UbunCast website</a><a href="https://tyclifford.com/UbunCast/performance/">Performance</a><a href="https://github.com/snick512/UbunCast">GitHub</a></nav>
+  <nav class="header-links" aria-label="Product links"><a href="https://ubuncast.org/">UbunCast website</a><a href="https://ubuncast.org/performance/">Performance</a><a href="https://github.com/snick512/UbunCast">GitHub</a></nav>
   <div class="toolbar" id="appearance-controls" hidden>
     <label class="theme-select" for="theme">Theme <select id="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
     <label class="theme-select" for="accent">Accent <select id="accent"><option value="pink">Pink</option><option value="green">Green</option><option value="purple">Purple</option><option value="blue">Blue</option><option value="red">Red</option><option value="orange">Orange</option></select></label>

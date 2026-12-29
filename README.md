@@ -4,7 +4,7 @@
 
 Plain-English tutorials, production tips, accessibility guidance, and self-hosting documentation for broadcasters of all experience levels.
 
-[Open the Wiki](https://tyclifford.com/UbunCastWiki/) · [UbunCast](https://github.com/snick512/UbunCast) · [Performance results](https://tyclifford.com/UbunCast/performance/)
+[Open the Wiki](https://ubuncast.org/wiki/) · [UbunCast website](https://ubuncast.org/) · [UbunCast source](https://github.com/snick512/UbunCast) · [Performance results](https://ubuncast.org/performance/)
 
 The 27 tutorials cover Desktop 0.0.2-alpha and Relay 0.5.1, including voice isolation, audio and video starting settings, captions, recording, playlists, virtual microphone routing, and independent audience delivery. Self-hosting guides include reverse proxies and TLS certificate renewal. Configuration examples are instructional, not guarantees of performance or accessibility compliance.
 
@@ -25,7 +25,7 @@ Install Python 3 and Pandoc, then run:
 python3 build.py
 ```
 
-Commit the generated `index.html` with changes to the Markdown, stylesheet, script, or assets. GitHub Pages serves the static files from the root of this repository. To produce a self-contained offline preview:
+Commit the generated `index.html` with changes to the Markdown, stylesheet, script, or assets. The UbunCast Pages workflow copies these static files into https://ubuncast.org/wiki/. The repository remains the editable source; changes are picked up by the scheduled or manually triggered UbunCast website deployment. To produce a self-contained offline preview:
 
 ```sh
 python3 build.py --preview /tmp/UbunCast-Wiki-Preview.html
