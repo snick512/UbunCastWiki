@@ -16,6 +16,8 @@ for t in TOPICS:
     t["title"] = (ROOT / "topics" / (t["slug"] + ".md")).read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
 
 CAPTIONS = {
+    "mobile-broadcaster.png": ("Actual mobile broadcaster — portrait rehearsal with a simulated camera",420,920),
+    "mobile-controls.png": ("Actual mobile broadcaster — orientation, quality and camera controls",420,920),
     "studio.png": ("Studio overview — application demo",1780,1120),
     "voice-isolation.png": ("Voice isolation and processing power",1080,860),
     "production-tone.png": ("Production tone and inline help",1080,860),
@@ -93,7 +95,7 @@ def make(preview=False, screenshots=None, icon=None):
         script = "<script>" + (ROOT/"wiki.js").read_text(encoding="utf-8") + "</script>"
         icon_src = "data:image/svg+xml;base64," + base64.b64encode(icon.read_bytes()).decode("ascii")
     else:
-        style = '<link rel="stylesheet" href="wiki.css?v=20261227">'
+        style = '<link rel="stylesheet" href="wiki.css?v=mobile-20261229">'
         script = '<script src="wiki.js?v=20261227" defer></script>'
         icon_src = "ubuncast.svg"
     sidebar = []
@@ -162,3 +164,4 @@ def main():
     print(f"Rendered {len(TOPICS)} Markdown topics to index.html" + (" and offline preview" if args.preview else ""))
 if __name__ == "__main__":
     main()
+
