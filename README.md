@@ -25,7 +25,7 @@ Install Python 3 and Pandoc, then run:
 python3 build.py
 ```
 
-Commit the generated `index.html` with changes to the Markdown, stylesheet, script, or assets. The UbunCast Pages workflow copies these static files into https://ubuncast.org/wiki/. The repository remains the editable source; changes are picked up by the scheduled or manually triggered UbunCast website deployment. To produce a self-contained offline preview:
+Commit the generated `index.html` with changes to the Markdown, stylesheet, script, or assets. The UbunCast Pages site publishes a static mirror of these files at https://ubuncast.org/wiki/. This repository remains the editable source. After editing the Wiki, refresh the public mirror using the instructions in [UbunCast's Pages deployment guide](https://github.com/snick512/UbunCast/blob/main/docs/PAGES.md). To produce a self-contained offline preview:
 
 ```sh
 python3 build.py --preview /tmp/UbunCast-Wiki-Preview.html
