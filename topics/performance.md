@@ -36,4 +36,4 @@ Choose audio-only when video does not add value. Start at 720p30 rather than 108
 
 **Tip:** Observe real CPU, memory, disk, upload, output errors, viewer playback and recognition latency during a rehearsal of the same length as your show. Leave headroom for other tasks.
 
-[Performance results and capacity calculator](https://tyclifford.com/UbunCast/performance/) · [Desktop results](https://tyclifford.com/UbunCast/performance/#desktop-results) · [Relay results](https://tyclifford.com/UbunCast/performance/#relay-results) · [Hardware](https://tyclifford.com/UbunCast/performance/#hardware) · [Benchmark evidence](https://github.com/snick512/UbunCast/blob/main/docs/performance/UbunCast-Capacity-Assessment-2026-12-23.md)
+[Performance results and capacity calculator](https://ubuncast.org/performance/) · [Desktop results](https://ubuncast.org/performance/#desktop-results) · [Relay results](https://ubuncast.org/performance/#relay-results) · [Hardware](https://ubuncast.org/performance/#hardware) · [Benchmark evidence](https://github.com/snick512/UbunCast/blob/main/docs/performance/UbunCast-Capacity-Assessment-2026-12-23.md)
