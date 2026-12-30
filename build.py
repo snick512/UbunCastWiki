@@ -25,6 +25,8 @@ CAPTIONS = {
     "video-pad.png": ("Video Pad during a demo clip",1780,1120),
     "playlists.png": ("The separate Playlists workspace",1780,1120),
     "metadata.png": ("Icecast Metadata controls",1052,610),
+    "rtmp-settings.png": ("Actual Studio settings — RTMP server URL and masked dummy key",770,690),
+    "rtmp-servers.png": ("Actual Broadcast destinations — two independently controlled RTMP profiles (demo values)",1052,430),
     "destinations.png": ("Independent broadcasting destination profiles",1052,610),
     "recording-settings.png": ("Recording and replay options",1080,860),
     "production-copy.png": ("Loudness-normalized publishing copy settings",1080,860),

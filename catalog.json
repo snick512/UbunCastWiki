@@ -69,8 +69,8 @@
       },
       {
         "slug": "destinations",
-        "description": "Choose and configure RTMP and Icecast destinations on your terms.",
-        "keywords": "stream broadcasting destination server stream key icecast rtmp network"
+        "description": "Connect YouTube, Twitch or other RTMP services using a server URL and stream key; configure Icecast, too.",
+        "keywords": "stream broadcasting destination server stream key icecast rtmp rtmps network youtube twitch encoder ingest multi streaming simulcast virtual microphone"
       },
       {
         "slug": "captions",
